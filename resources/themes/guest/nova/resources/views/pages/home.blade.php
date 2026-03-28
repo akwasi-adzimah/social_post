@@ -14,11 +14,11 @@
                 </span>
 
                 <h1 class="mt-7 max-w-4xl text-6xl font-bold leading-none tracking-tight text-slate-950 md:text-8xl xl:text-9xl">
-                    {{ __("Publish faster with AI, bulk posting, RSS scheduling, and team-ready tools.") }}
+                    {{ __("Run your publishing workflow from one place") }}
                 </h1>
 
                 <p class="mt-7 max-w-2xl text-lg font-medium leading-8 text-slate-600">
-                    {{ __("Get one workspace for dashboard visibility, scheduled publishing, AI-assisted content, bulk posting, RSS automation, media search, captions, groups, files, proxies, and more.") }}
+                    {{ __("Schedule posts, automate RSS publishing, generate AI content, manage media, and collaborate with your team; all inside one publishing operation platform") }}
                 </p>
 
                 <div class="mt-10 flex flex-wrap gap-4">
@@ -74,10 +74,10 @@
                 {{ __("Core capabilities") }}
             </span>
             <h2 class="mt-6 text-5xl font-bold leading-tight tracking-tight text-slate-950 md:text-7xl">
-                {{ __("Everything needed to run daily publishing work without chaos") }}
+                {{ __("Everything you need to publish faster and stay organized") }}
             </h2>
             <p class="mt-5 text-lg font-medium leading-8 text-slate-500">
-                {{ __("The platform is structured around the workflows your team actually uses every day: publishing, content creation, media handling, team coordination, and account operations.") }}
+                {{ __("This platform helps creators, brands, and agencies manage content without the chaos. From planning and AI-assisted writing to bulk posting and RSS automation, your team can handle the entire publishing workflow in one workspace") }}
             </p>
         </div>
 
@@ -96,9 +96,9 @@
                 <div class="flex h-16 w-16 items-center justify-center rounded-3xl bg-violet-100 text-2xl text-violet-600">
                     <i class="fa-light fa-wand-magic-sparkles"></i>
                 </div>
-                <h3 class="mt-6 text-2xl font-bold text-slate-950">{{ __("AI and content tools") }}</h3>
+                <h3 class="mt-6 text-2xl font-bold text-slate-950">{{ __("AI Content Publishing") }}</h3>
                 <p class="mt-4 text-base font-medium leading-8 text-slate-600">
-                    {{ __("Use AI Publishing, AI Contents, caption support, media search, and file handling to prepare content faster without leaving the workflow.") }}
+                    {{ __("Generate captions, post ideas, and content drafts faster so your team spends less time staring at a blank page") }}
                 </p>
             </div>
 
@@ -106,9 +106,9 @@
                 <div class="flex h-16 w-16 items-center justify-center rounded-3xl bg-blue-100 text-2xl text-blue-600">
                     <i class="fa-light fa-users"></i>
                 </div>
-                <h3 class="mt-6 text-2xl font-bold text-slate-950">{{ __("Team and account ops") }}</h3>
+                <h3 class="mt-6 text-2xl font-bold text-slate-950">{{ __("Media Management") }}</h3>
                 <p class="mt-4 text-base font-medium leading-8 text-slate-600">
-                    {{ __("Coordinate teams, groups, watermarking, proxies, and support without spreading work across separate admin tools.") }}
+                    {{ __("Store, organize, and reuse files, images, and creative assets without digging through folders") }}
                 </p>
             </div>
         </div>
